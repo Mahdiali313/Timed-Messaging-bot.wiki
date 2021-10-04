@@ -25,13 +25,14 @@
 ***
 
 ### تصاویر
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b1.jpg)
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b2.jpg)
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b3.jpg)
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b4.jpg)
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b5.jpg)
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b6.jpg)
-![](https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b7.jpg)
-
-
 </div>
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b1.jpg" width="300">
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b2.jpg" width="300">
+   
+   .
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b3.jpg" width="300">
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b4.jpg" width="300">
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b5.jpg" width="300">
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b6.jpg" width="300">
+<img src="https://github.com/Mahdiali313/Timed-Messaging-bot/blob/28a9e0d3ab39ff016df33b40be3348d46dfd9bc2/img/b7.jpg" width="300">
+
